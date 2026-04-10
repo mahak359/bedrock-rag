@@ -1,0 +1,7 @@
+# Core
+streamlit==1.35.0
+boto3==1.34.0
+python-dotenv==1.0.1
+
+# App 2 only — Gemini generation
+google-genai==0.8.0
